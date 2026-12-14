@@ -67,10 +67,11 @@ cmd_new() {
 	[[ -d $wt ]] || die "herdr did not return a worktree: $out"
 
 	# A fresh worktree has only tracked files. Bring over gitignored *files* (.env, generated
-	# data); ignored *directories* (node_modules, dist, .next) are rebuilt, not copied.
+	# data); ignored *directories* (node_modules, dist, .next) are rebuilt, not copied. Nor are
+	# tsc's incremental caches: they would claim those missing outputs are already emitted.
 	git -C "$repo" ls-files --others --ignored --exclude-standard --directory -z |
 		while IFS= read -r -d '' f; do
-			[[ $f == */ || $f == *.log || $f == *.DS_Store ]] && continue
+			[[ $f == */ || $f == *.log || $f == *.DS_Store || $f == *tsbuildinfo* ]] && continue
 			mkdir -p "$wt/$(dirname "$f")"
 			cp -n "$repo/$f" "$wt/$f" || true
 		done

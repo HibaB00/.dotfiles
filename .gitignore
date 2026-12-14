@@ -45,3 +45,6 @@ id_dsa
 # Temporary files
 tmp/
 temp/
+
+# Per-repo agent-wt hooks describe private projects — keep them local
+herdr/.config/herdr/agent-wt.d/
