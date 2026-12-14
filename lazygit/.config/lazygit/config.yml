@@ -2,32 +2,32 @@
 gui:
   theme:
     activeBorderColor:
-      - "#7DCFFF"
+      - "#8CCED6"
       - bold
     inactiveBorderColor:
-      - "#5A5F78"
+      - "#6C6E77"
     optionsTextColor:
-      - "#7AA2F7"
+      - "#A6C0E0"
     selectedLineBgColor:
-      - "#141620"
+      - "#363636"
     selectedRangeBgColor:
-      - "#141620"
+      - "#363636"
     cherryPickedCommitBgColor:
-      - "#1F2335"
+      - "#44454A"
     cherryPickedCommitFgColor:
-      - "#BB9AF7"
+      - "#BCABE8"
     markedBaseCommitBgColor:
-      - "#1F2335"
+      - "#44454A"
     markedBaseCommitFgColor:
-      - "#C7A1FF"
+      - "#E1A2C2"
     unstagedChangesColor:
-      - "#F38BA8"
+      - "#EC8486"
     defaultFgColor:
-      - "#D8DCE8"
+      - "#DCDDE0"
     searchingActiveBorderColor:
-      - "#7DCFFF"
-    authorColors:
-      "*": "#7AA2F7"
-    branchColorPatterns:
-      ^main(/|$): "#BB9AF7"
-      ^master(/|$): "#BB9AF7"
+      - "#8CCED6"
+  authorColors:
+    "*": "#A6C0E0"
+  branchColorPatterns:
+    ^main(/|$): "#BCABE8"
+    ^master(/|$): "#BCABE8"

@@ -24,7 +24,10 @@ return {
   bg_float        = "$THEME_BG_FLOAT",
   bg_highlight    = "$THEME_BG_HIGHLIGHT",
   bg_select       = "$THEME_BG_SELECT",
+  diff_add        = "$THEME_BG_DIFF_ADD",
+  diff_delete     = "$THEME_BG_DIFF_DELETE",
   fg              = "$THEME_FG",
+  fg_bright       = "$THEME_FG_BRIGHT",
   fg_dark         = "$THEME_FG_DARK",
   comment         = "$THEME_COMMENT",
   gutter          = "$THEME_GUTTER",
@@ -122,7 +125,7 @@ color11                 $THEME_YELLOW
 color12                 $THEME_BLUE
 color13                 $THEME_MAGENTA
 color14                 $THEME_CYAN
-color15                 $THEME_FG
+color15                 $THEME_FG_BRIGHT
 EOF
 
 # ---------------------------------------------------------------------------
